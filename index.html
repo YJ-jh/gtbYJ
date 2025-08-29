@@ -1,0 +1,67 @@
+<!DOCTYPE html> <!-- 문서 타입을 HTML5로 선언 -->
+<html lang="ko"> <!-- 문서 언어를 한국어로 설정 -->
+<head> <!-- 문서 헤드 시작 -->
+  <meta charset="utf-8" /> <!-- 문자 인코딩을 UTF-8로 지정 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" /> <!-- 모바일 대응을 위한 뷰포트 설정 -->
+  <title>로니의 생일파티 초청장</title> <!-- 페이지 제목 -->
+  <meta name="description" content="2025년 9월 6일, 수원컨벤션센터 카네기홀에서 열리는 로니의 생일파티에 초대합니다." /> <!-- 검색엔진 설명 -->
+  <link rel="stylesheet" href="styles.css" /> <!-- 외부 스타일시트 연결 -->
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet" /> <!-- 웹폰트 -->
+</head> <!-- 문서 헤드 종료 -->
+<body> <!-- 문서 바디 시작 -->
+  <div class="background-decor" aria-hidden="true"></div> <!-- 배경 장식 -->
+
+  <main class="container" role="main" aria-labelledby="invite-title"> <!-- 메인 컨테이너 -->
+    <header class="header"> <!-- 상단 헤더 -->
+      <h1 id="invite-title" class="title">로니의 생일파티에 초대합니다</h1> <!-- 초대장 타이틀 -->
+      <p class="subtitle">함께해 주시면 더 빛나는 하루가 될 거예요 ✨</p> <!-- 보조 문구 -->
+    </header> <!-- 헤더 종료 -->
+
+    <section class="card" aria-label="행사 정보"> <!-- 초청 카드 -->
+      <div class="image-wrapper"> <!-- 이미지 감싸는 컨테이너 -->
+        <img src="Ronii01.jpg" alt="로니 생일파티 사진" class="cover-image" /> <!-- 초대장 대표 이미지 -->
+      </div>
+      <div class="badge">BIRTHDAY • PARTY</div> <!-- 배지 -->
+      <h2 class="name">RONI’S BIRTHDAY</h2> <!-- 행사명 -->
+      <p class="lead">2025년 9월 6일(토) • 오후 1시 → 2시</p> <!-- 날짜/시간 -->
+      <hr class="divider" /> <!-- 구분선 -->
+
+      <ul class="details" role="list"> <!-- 상세 정보 -->
+        <li class="detail-item">
+          <span class="detail-label">날짜</span>
+          <time datetime="2025-09-06T13:00:00+09:00" class="detail-value">2025년 9월 6일(토)</time>
+        </li>
+        <li class="detail-item">
+          <span class="detail-label">시간</span>
+          <span class="detail-value">오후 1시 ~ 2시</span>
+        </li>
+        <li class="detail-item">
+          <span class="detail-label">장소</span>
+          <address class="detail-value not-italic">수원컨벤션센터 카네기홀</address>
+        </li>
+      </ul>
+
+      <div class="actions"> <!-- 버튼 그룹 -->
+        <a id="calendarBtn" class="button primary" href="#" role="button">캘린더에 추가</a>
+        <a class="button outline" href="https://www.google.com/maps/search/?api=1&query=%EC%88%98%EC%9B%90%EC%BB%A8%EB%B2%A4%EC%85%98%EC%84%BC%ED%84%B0%20%EC%B9%B4%EB%84%A4%EA%B8%B0%ED%99%80" target="_blank" rel="noopener noreferrer" role="button">지도 열기</a>
+      </div>
+
+      <p class="note">가능하시다면 8월 31일까지 참석 여부를 알려주세요.</p>
+    </section>
+
+    <section class="rsvp" aria-label="참석 회신"> <!-- RSVP -->
+      <h3 class="rsvp-title">RSVP</h3>
+      <p class="rsvp-help">아래 버튼으로 간단히 회신해 주세요.</p>
+      <div class="rsvp-actions">
+        <a class="chip yes" href="sms:?&body=%EB%A1%9C%EB%8B%88%20%EC%83%9D%EC%9D%BC%ED%8C%8C%ED%8B%B0%20%EC%B0%B8%EC%84%9D%ED%95%A0%EA%B3%A0%20%ED%9A%8C%EC%8B%A0%ED%95%98%EC%98%80%EC%96%B4%EC%9A%94%21" role="button">참석해요 🎉</a>
+        <a class="chip no" href="sms:?&body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EB%A1%9C%EB%8B%88%20%EC%83%9D%EC%9D%BC%ED%8C%8C%ED%8B%B0%20%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4%EB%8D%B0%20%EB%B6%80%EB%93%9C%EC%8B%9C%20%EB%AA%A8%EC%8B%9C%EA%B2%A0%EC%96%B4%EC%9A%94%20%F0%9F%99%8F" role="button">다음에 😢</a>
+      </div>
+    </section>
+
+    <footer class="footer" aria-label="푸터"> <!-- 푸터 -->
+      <p class="smallprint">© 2025 Roni’s Birthday • 함께해 주셔서 감사합니다 💛</p>
+    </footer>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
